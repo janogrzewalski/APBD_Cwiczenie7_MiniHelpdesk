@@ -1,0 +1,53 @@
+﻿@model MiniHelpdesk.ViewModels.TicketDetailsViewModel
+
+@{
+    ViewData["Title"] = "Szczegóły zgłoszenia";
+}
+
+<h1>@Model.Ticket.Title</h1>
+
+<p>
+    <strong>Status:</strong> @Model.Ticket.Status
+</p>
+
+<p>
+    <strong>Opis:</strong> @Model.Ticket.Description
+</p>
+
+<p>
+    <strong>Utworzono:</strong> @Model.Ticket.CreatedAt.ToLocalTime()
+</p>
+
+@if (Model.Ticket.Status != MiniHelpdesk.Models.TicketStatus.Closed)
+{
+    <form asp-action="Close" asp-route-id="@Model.Ticket.Id" method="post">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-warning">Zamknij zgłoszenie</button>
+    </form>
+}
+
+<hr />
+
+<h2>Komentarze</h2>
+
+@if (!Model.Comments.Any())
+{
+    <p>Brak komentarzy.</p>
+}
+else
+{
+    <ul>
+        @foreach (var comment in Model.Comments)
+        {
+            <li>
+                <strong>@comment.Author</strong>
+                <small>@comment.CreatedAt.ToLocalTime()</small>
+                <p>@comment.Content</p>
+            </li>
+        }
+    </ul>
+}
+
+<p>
+    <a asp-action="Index">Powrót do listy</a>
+</p>

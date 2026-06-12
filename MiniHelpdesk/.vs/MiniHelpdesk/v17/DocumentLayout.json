@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\views\\tickets\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:views\\tickets\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\views\\tickets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:views\\tickets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\views\\tickets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:views\\tickets\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\middleware\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:middleware\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\minihelpdesk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:minihelpdesk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\repositories\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:repositories\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\data\\helpdeskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:data\\helpdeskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\viewmodels\\ticketdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:viewmodels\\ticketdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\viewmodels\\createticketviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:viewmodels\\createticketviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|c:\\users\\janke\\desktop\\zadanie 6\\minihelpdesk\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F3B905-0E8F-4A95-8588-71CB4CE97A24}|MiniHelpdesk.csproj|solutionrelative:models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tickets\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Details.cshtml",
+              "RelativeToolTip": "Views\\Tickets\\Details.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T08:50:02.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tickets\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Create.cshtml",
+              "RelativeToolTip": "Views\\Tickets\\Create.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T08:49:48.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tickets\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Tickets\\Index.cshtml",
+              "RelativeToolTip": "Views\\Tickets\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T08:49:30.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-12T08:48:25.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:48:16.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T08:47:57.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ErrorController.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:47:47.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RequestTimingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Middleware\\RequestTimingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\RequestTimingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Middleware\\RequestTimingMiddleware.cs",
+              "RelativeToolTip": "Middleware\\RequestTimingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:47:31.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "Controllers\\TicketsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:46:48.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Services\\TicketService.cs",
+              "RelativeToolTip": "Services\\TicketService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:46:31.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Services\\ITicketService.cs",
+              "RelativeDocumentMoniker": "Services\\ITicketService.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Services\\ITicketService.cs",
+              "RelativeToolTip": "Services\\ITicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:46:21.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Repositories\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TicketRepository.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Repositories\\TicketRepository.cs",
+              "RelativeToolTip": "Repositories\\TicketRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:46:02.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Repositories\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ITicketRepository.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Repositories\\ITicketRepository.cs",
+              "RelativeToolTip": "Repositories\\ITicketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:45:44.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HelpdeskDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Data\\HelpdeskDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HelpdeskDbContext.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Data\\HelpdeskDbContext.cs",
+              "RelativeToolTip": "Data\\HelpdeskDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:45:25.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TicketDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\ViewModels\\TicketDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TicketDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\ViewModels\\TicketDetailsViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TicketDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:44:15.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateTicketViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\ViewModels\\CreateTicketViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CreateTicketViewModel.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\ViewModels\\CreateTicketViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CreateTicketViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:44:03.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MiniHelpdesk",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\MiniHelpdesk.csproj",
+              "RelativeDocumentMoniker": "MiniHelpdesk.csproj",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\MiniHelpdesk.csproj",
+              "RelativeToolTip": "MiniHelpdesk.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T08:43:48.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "Models\\TicketComment.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\TicketComment.cs",
+              "RelativeToolTip": "Models\\TicketComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:43:36.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\Ticket.cs",
+              "RelativeToolTip": "Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:42:48.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "Models\\TicketStatus.cs",
+              "ToolTip": "C:\\Users\\Janke\\Desktop\\Zadanie 6\\MiniHelpdesk\\Models\\TicketStatus.cs",
+              "RelativeToolTip": "Models\\TicketStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T08:42:35.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

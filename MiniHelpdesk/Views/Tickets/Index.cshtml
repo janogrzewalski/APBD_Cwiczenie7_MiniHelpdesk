@@ -1,0 +1,35 @@
+﻿@model List<MiniHelpdesk.Models.Ticket>
+
+@{
+    ViewData["Title"] = "Lista zgłoszeń";
+}
+
+<h1>Lista zgłoszeń</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Dodaj zgłoszenie</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Tytuł</th>
+            <th>Status</th>
+            <th>Data utworzenia</th>
+            <th>Akcje</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ticket in Model)
+        {
+            <tr>
+                <td>@ticket.Title</td>
+                <td>@ticket.Status</td>
+                <td>@ticket.CreatedAt.ToLocalTime()</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@ticket.Id">Szczegóły</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
